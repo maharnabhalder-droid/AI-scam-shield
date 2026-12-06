@@ -1,0 +1,91 @@
+{
+  "appTitle": "AI Scam Shield",
+  "appSubtitle": "डिजिटल पेमेंट और UPI स्कैम पहचानें, समझें और रोकें",
+  "personaBadge": "सुरक्षा: रोज़मर्रा के UPI और डिजिटल बैंकिंग उपयोगकर्ता",
+  "privacyNote": "कोई डेटा सेव नहीं किया जाता। लिंक निष्क्रिय दिखाए जाते हैं और कभी अपने-आप नहीं खुलते।",
+  "themeToggleLight": "लाइट मोड पर जाएं",
+  "themeToggleDark": "डार्क मोड पर जाएं",
+  "themeChanged": "थीम बदल गई",
+  "languageChanged": "भाषा बदल गई",
+  "tabs": {
+    "text": "मैसेज / SMS",
+    "url": "लिंक / URL",
+    "email": "ईमेल",
+    "screenshot": "स्क्रीनशॉट"
+  },
+  "form": {
+    "textLabel": "संदिग्ध SMS, WhatsApp या पेमेंट मैसेज पेस्ट करें",
+    "textPlaceholder": "उदा: आपका SBI KYC समाप्त हो गया है। 24 घंटे में अपडेट न करने पर खाता ब्लॉक हो जाएगा...",
+    "urlLabel": "जांचने के लिए वेबसाइट या पेमेंट लिंक दर्ज करें",
+    "urlPlaceholder": "https://example.com/kyc-verify",
+    "emailHeadersLabel": "ईमेल हेडर (वैकल्पिक — स्पूफिंग पकड़ने में मदद करता है)",
+    "emailHeadersPlaceholder": "From: \"SBI Support\" <support@gmail.com>\nReply-To: claim@sbi-kyc.xyz",
+    "emailBodyLabel": "ईमेल का मुख्य भाग",
+    "emailBodyPlaceholder": "ईमेल का टेक्स्ट यहाँ पेस्ट करें...",
+    "screenshotLabel": "स्क्रीनशॉट अपलोड करें (PNG, JPEG, या WebP, अधिकतम 5 MB)",
+    "screenshotDrop": "पेमेंट या मैसेज का स्क्रीनशॉट यहाँ क्लिक या ड्रैग करें",
+    "screenshotCaptionLabel": "अतिरिक्त जानकारी (भेजने वाले ने क्या करने को कहा?)",
+    "screenshotCaptionPlaceholder": "उदा: ₹5,000 कैशबैक पाने के लिए यह QR कोड स्कैन करने को कहा",
+    "scanButton": "स्कैम की जांच करें",
+    "scanningButton": "विश्लेषण जारी है...",
+    "clearButton": "साफ़ करें",
+    "samplesLabel": "नमूना आज़माएं:",
+    "sampleDanger": "फर्जी KYC + लिंक",
+    "sampleSuspicious": "UPI कैशबैक लालच",
+    "sampleSafe": "असली बैंक अलर्ट"
+  },
+  "stages": {
+    "normalizing": "इनपुट सुरक्षित किया जा रहा है...",
+    "analyzing_rules": "UPI और फ़िशिंग नियम जांचे जा रहे हैं...",
+    "analyzing_url": "डोमेन और SSRF सुरक्षा की जांच...",
+    "analyzing_email": "ईमेल हेडर और सामग्री की जांच...",
+    "sanitizing_image": "स्क्रीनशॉट सुरक्षित रूप से प्रोसेस हो रहा है...",
+    "analyzing_ai": "AI व्याख्या तैयार हो रही है..."
+  },
+  "verdicts": {
+    "Safe": "सुरक्षित",
+    "Suspicious": "संदिग्ध",
+    "Dangerous": "खतरनाक",
+    "Uncertain": "अनिश्चित — स्वयं जांचें"
+  },
+  "results": {
+    "riskScoreLabel": "जोखिम स्कोर",
+    "whyRiskyHeading": "यह जोखिम भरा क्यों लग रहा है",
+    "noRedFlags": "हमारी जांच में कोई विशेष खतरा संकेत नहीं मिला।",
+    "whatToDoHeading": "आपको क्या करना चाहिए",
+    "spotTipHeading": "अगली बार इस स्कैम को कैसे पहचानें",
+    "defangedLinksHeading": "पहचाने गए लिंक (निष्क्रिय और क्लिक करने योग्य नहीं)",
+    "copyLink": "निष्क्रिय लिंक कॉपी करें",
+    "copySafeSummary": "सुरक्षित सारांश कॉपी करें",
+    "copiedToast": "क्लिपबोर्ड पर कॉपी हो गया",
+    "scanCompleteToast": "जांच पूरी हुई",
+    "cachedBadge": "त्वरित कैश परिणाम",
+    "matchedLabel": "मेल खाया:",
+    "sourceHybrid": "नियम + Gemini AI",
+    "sourceRules": "तेज़ नियम इंजन",
+    "sourceFallback": "नियम इंजन (AI फ़ॉलबैक)"
+  },
+  "errors": {
+    "emptyInput": "कृपया जांचने से पहले सामग्री दर्ज करें या अपलोड करें।",
+    "invalidFile": "कृपया 5 MB से कम का PNG, JPEG या WebP चित्र अपलोड करें।",
+    "networkError": "स्कैनिंग सेवा से संपर्क नहीं हो सका। कृपया पुनः प्रयास करें।"
+  },
+  "dashboard": {
+    "statusOnline": "शील्ड इंजन सक्रिय",
+    "zeroStorage": "ज़ीरो-स्टोरेज गोपनीयता",
+    "ssrfGuard": "SSRF और लिंक सुरक्षा चालू",
+    "helpline": "साइबर हेल्पलाइन: 1930"
+  },
+  "playbook": {
+    "title": "UPI और डिजिटल पेमेंट सुरक्षा प्लेबुक",
+    "subtitle": "बाईं ओर कोई भी संदेश, लिंक, ईमेल या स्क्रीनशॉट जांचें—या नीचे दिए गए सुरक्षा नियम पढ़ें।",
+    "rule1Title": "PIN केवल पैसे भेजने के लिए है",
+    "rule1Desc": "कैशबैक, रिफंड या इनाम पाने के लिए कभी भी UPI PIN डालने या QR कोड स्कैन करने की ज़रूरत नहीं होती।",
+    "rule2Title": "अर्जेंट KYC धमकी की स्वतंत्र जांच करें",
+    "rule2Desc": "बैंक कभी भी SMS या WhatsApp लिंक से 24 घंटे में खाता बंद करने की धमकी नहीं देते। सीधे आधिकारिक बैंक ऐप खोलें।",
+    "rule3Title": "स्क्रीन-शेयरिंग ऐप इंस्टॉल न करें",
+    "rule3Desc": "बैंक सपोर्ट बनकर धोखेबाज़ OTP और बैंकिंग जानकारी चुराने के लिए AnyDesk या TeamViewer इंस्टॉल करवाते हैं।",
+    "emergencyTitle": "पहले ही लिंक पर क्लिक किया या पैसे कट गए?",
+    "emergencyDesc": "तुरंत 1930 (राष्ट्रीय साइबर हेल्पलाइन) पर कॉल करें या लेनदेन रोकने के लिए cybercrime.gov.in पर रिपोर्ट करें।"
+  }
+}

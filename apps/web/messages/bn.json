@@ -1,0 +1,91 @@
+{
+  "appTitle": "AI Scam Shield",
+  "appSubtitle": "ডিজিটাল পেমেন্ট ও UPI স্ক্যাম শনাক্ত করুন, বুঝুন এবং প্রতিরোধ করুন",
+  "personaBadge": "সুরক্ষা: দৈনন্দিন UPI ও ডিজিটাল ব্যাংকিং ব্যবহারকারী",
+  "privacyNote": "কোনো তথ্য সংরক্ষণ করা হয় না। লিঙ্কগুলো নিষ্ক্রিয় রাখা হয় এবং কখনোই স্বয়ংক্রিয়ভাবে খোলা হয় না।",
+  "themeToggleLight": "লাইট মোডে যান",
+  "themeToggleDark": "ডার্ক মোডে যান",
+  "themeChanged": "থিম পরিবর্তিত হয়েছে",
+  "languageChanged": "ভাষা পরিবর্তিত হয়েছে",
+  "tabs": {
+    "text": "মেসেজ / SMS",
+    "url": "লিঙ্ক / URL",
+    "email": "ইমেইল",
+    "screenshot": "স্ক্রিনশট"
+  },
+  "form": {
+    "textLabel": "সন্দেহজনক SMS, WhatsApp বা পেমেন্ট মেসেজ পেস্ট করুন",
+    "textPlaceholder": "যেমন: আপনার SBI KYC মেয়াদ শেষ হয়েছে। ২৪ ঘণ্টার মধ্যে আপডেট না করলে অ্যাকাউন্ট বন্ধ হয়ে যাবে...",
+    "urlLabel": "যাচাই করার জন্য ওয়েবসাইট বা পেমেন্ট লিঙ্ক দিন",
+    "urlPlaceholder": "https://example.com/kyc-verify",
+    "emailHeadersLabel": "ইমেইল হেডার (ঐচ্ছিক — স্পুফিং ধরতে সাহায্য করে)",
+    "emailHeadersPlaceholder": "From: \"SBI Support\" <support@gmail.com>\nReply-To: claim@sbi-kyc.xyz",
+    "emailBodyLabel": "ইমেইলের মূল অংশ",
+    "emailBodyPlaceholder": "ইমেইলের লেখা এখানে পেস্ট করুন...",
+    "screenshotLabel": "স্ক্রিনশট আপলোড করুন (PNG, JPEG বা WebP, সর্বোচ্চ ৫ MB)",
+    "screenshotDrop": "পেমেন্ট বা মেসেজের স্ক্রিনশট এখানে ক্লিক বা ড্র্যাগ করে দিন",
+    "screenshotCaptionLabel": "অতিরিক্ত তথ্য (প্রেরক আপনাকে কী করতে বলেছে?)",
+    "screenshotCaptionPlaceholder": "যেমন: ৫,০০০ টাকা ক্যাশব্যাক পেতে এই QR কোড স্ক্যান করতে বলেছে",
+    "scanButton": "স্ক্যাম যাচাই করুন",
+    "scanningButton": "বিশ্লেষণ চলছে...",
+    "clearButton": "মুছে ফেলুন",
+    "samplesLabel": "নমুনা দেখুন:",
+    "sampleDanger": "ভুয়া KYC + লিঙ্ক",
+    "sampleSuspicious": "UPI ক্যাশব্যাক লোভ",
+    "sampleSafe": "আসল ব্যাংক অ্যালার্ট"
+  },
+  "stages": {
+    "normalizing": "ইনপুট নিরাপদ করা হচ্ছে...",
+    "analyzing_rules": "UPI ও ফিশিং নিয়ম পরীক্ষা চলছে...",
+    "analyzing_url": "ডোমেইন ও SSRF নিরাপত্তা পরীক্ষা চলছে...",
+    "analyzing_email": "ইমেইল হেডার ও মূল অংশ পরীক্ষা চলছে...",
+    "sanitizing_image": "স্ক্রিনশট নিরাপদভাবে প্রক্রিয়া করা হচ্ছে...",
+    "analyzing_ai": "AI ব্যাখ্যা তৈরি হচ্ছে..."
+  },
+  "verdicts": {
+    "Safe": "নিরাপদ",
+    "Suspicious": "সন্দেহজনক",
+    "Dangerous": "বিপজ্জনক",
+    "Uncertain": "অনিশ্চিত — নিজে যাচাই করুন"
+  },
+  "results": {
+    "riskScoreLabel": "ঝুঁকির মাত্রা",
+    "whyRiskyHeading": "কেন এটি ঝুঁকিপূর্ণ মনে হচ্ছে",
+    "noRedFlags": "আমাদের পরীক্ষায় কোনো সুনির্দিষ্ট ঝুঁকির চিহ্ন পাওয়া যায়নি।",
+    "whatToDoHeading": "আপনার এখন কী করা উচিত",
+    "spotTipHeading": "পরের বার এই স্ক্যাম চেনার উপায়",
+    "defangedLinksHeading": "শনাক্তকৃত লিঙ্ক (নিষ্ক্রিয় ও ক্লিকযোগ্য নয়)",
+    "copyLink": "নিষ্ক্রিয় লিঙ্ক কপি করুন",
+    "copySafeSummary": "নিরাপদ সারসংক্ষেপ কপি করুন",
+    "copiedToast": "ক্লিপবোর্ডে কপি হয়েছে",
+    "scanCompleteToast": "স্ক্যান সম্পন্ন হয়েছে",
+    "cachedBadge": "দ্রুত ক্যাশ ফলাফল",
+    "matchedLabel": "মিলেছে:",
+    "sourceHybrid": "নিয়ম + Gemini AI",
+    "sourceRules": "দ্রুত নিয়ম ইঞ্জিন",
+    "sourceFallback": "নিয়ম ইঞ্জিন (AI ফলব্যাক)"
+  },
+  "errors": {
+    "emptyInput": "যাচাই করার আগে অনুগ্রহ করে কন্টেন্ট লিখুন বা আপলোড করুন।",
+    "invalidFile": "অনুগ্রহ করে ৫ MB-এর কম PNG, JPEG বা WebP ছবি আপলোড করুন।",
+    "networkError": "স্ক্যানিং সার্ভিসে সংযোগ করা যায়নি। আবার চেষ্টা করুন।"
+  },
+  "dashboard": {
+    "statusOnline": "শিল্ড ইঞ্জিন সক্রিয়",
+    "zeroStorage": "জিরো-স্টোরেজ গোপনীয়তা",
+    "ssrfGuard": "SSRF ও লিঙ্ক সুরক্ষা চালু",
+    "helpline": "সাইবার হেল্পলাইন: ১৯৩০ (1930)"
+  },
+  "playbook": {
+    "title": "UPI ও ডিজিটাল পেমেন্ট সুরক্ষা গাইড",
+    "subtitle": "বাঁদিকে সন্দেহজনক মেসেজ, লিঙ্ক, ইমেইল বা স্ক্রিনশট দিন—অথবা নিচের জরুরি নিয়মগুলো দেখে নিন।",
+    "rule1Title": "PIN শুধুমাত্র টাকা পাঠানোর জন্য",
+    "rule1Desc": "ক্যাশব্যাক, রিফান্ড বা পুরস্কার পেতে কখনোই UPI PIN দিতে বা QR কোড স্ক্যান করতে হয় না।",
+    "rule2Title": "জরুরি KYC হুমকি আলাদাভাবে যাচাই করুন",
+    "rule2Desc": "ব্যাংক কখনোই SMS বা WhatsApp লিঙ্কে ২৪ ঘণ্টায় অ্যাকাউন্ট বন্ধের হুমকি দেয় না। সরাসরি অফিসিয়াল ব্যাংক অ্যাপ খুলুন।",
+    "rule3Title": "স্ক্রিন-শেয়ারিং অ্যাপ ইনস্টল করবেন না",
+    "rule3Desc": "ভুয়া ব্যাংক সাপোর্ট OTP ও পাসওয়ার্ড চুরি করতে AnyDesk বা TeamViewer ইনস্টল করতে বলে।",
+    "emergencyTitle": "ইতিমধ্যে ক্লিক করেছেন বা টাকা হারিয়েছেন?",
+    "emergencyDesc": "অবিলম্বে ১৯৩০ (1930) নম্বরে কল করুন অথবা প্রতারণামূলক লেনদেন আটকাতে cybercrime.gov.in-এ অভিযোগ জানান।"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "appTitle": "AI Scam Shield",
+  "appSubtitle": "Detect, Explain & Prevent Digital Payment and UPI Scams",
+  "personaBadge": "Protected: Everyday UPI & Digital Banking Users",
+  "privacyNote": "Nothing is stored. Links are defanged and never auto-opened. Content is analyzed securely via server-side AI.",
+  "themeToggleLight": "Switch to light mode",
+  "themeToggleDark": "Switch to dark mode",
+  "themeChanged": "Theme updated",
+  "languageChanged": "Language updated",
+  "tabs": {
+    "text": "Message / SMS",
+    "url": "URL / Link",
+    "email": "Email",
+    "screenshot": "Screenshot"
+  },
+  "form": {
+    "textLabel": "Paste suspicious SMS, WhatsApp, or payment message",
+    "textPlaceholder": "e.g. Dear Customer, your SBI YONO KYC is expired. Update within 24 hours or account will be blocked...",
+    "urlLabel": "Enter website or payment link to inspect",
+    "urlPlaceholder": "https://example.com/kyc-verify",
+    "emailHeadersLabel": "Email headers (optional — helps detect spoofing)",
+    "emailHeadersPlaceholder": "From: \"SBI Support\" <support@gmail.com>\nReply-To: claim@sbi-kyc.xyz",
+    "emailBodyLabel": "Email body",
+    "emailBodyPlaceholder": "Paste the email text here...",
+    "screenshotLabel": "Upload a screenshot (PNG, JPEG, or WebP, max 5 MB)",
+    "screenshotDrop": "Click or drag & drop a payment/SMS screenshot here",
+    "screenshotCaptionLabel": "Optional context (what did the sender ask you to do?)",
+    "screenshotCaptionPlaceholder": "e.g. They asked me to scan this QR code to receive ₹5,000 cashback",
+    "scanButton": "Scan for Scams",
+    "scanningButton": "Analyzing...",
+    "clearButton": "Clear",
+    "samplesLabel": "Try a sample:",
+    "sampleDanger": "Fake KYC + Link",
+    "sampleSuspicious": "UPI Cashback Lure",
+    "sampleSafe": "Legitimate Bank Alert"
+  },
+  "stages": {
+    "normalizing": "Sanitizing input...",
+    "analyzing_rules": "Running fast UPI & phishing heuristics...",
+    "analyzing_url": "Checking domain & SSRF safety...",
+    "analyzing_email": "Verifying email headers & body...",
+    "sanitizing_image": "Re-encoding & validating screenshot...",
+    "analyzing_ai": "Generating AI explanation..."
+  },
+  "verdicts": {
+    "Safe": "Safe",
+    "Suspicious": "Suspicious",
+    "Dangerous": "Dangerous",
+    "Uncertain": "Uncertain — Verify Manually"
+  },
+  "results": {
+    "riskScoreLabel": "Risk Score",
+    "whyRiskyHeading": "Why this looks risky",
+    "noRedFlags": "No specific red flags triggered by our checks.",
+    "whatToDoHeading": "What you should do",
+    "spotTipHeading": "How to spot this scam next time",
+    "defangedLinksHeading": "Detected links (defanged & non-clickable)",
+    "copyLink": "Copy defanged link",
+    "copySafeSummary": "Copy Safe Summary",
+    "copiedToast": "Copied to clipboard",
+    "scanCompleteToast": "Scan complete",
+    "cachedBadge": "Instant cache hit",
+    "matchedLabel": "Matched:",
+    "sourceHybrid": "Rules + Gemini AI",
+    "sourceRules": "Fast Rules Engine",
+    "sourceFallback": "Rules Engine (AI Fallback)"
+  },
+  "errors": {
+    "emptyInput": "Please enter content to scan before submitting.",
+    "invalidFile": "Please upload a PNG, JPEG, or WebP image under 5 MB.",
+    "networkError": "Could not reach the scanning service. Please try again."
+  },
+  "dashboard": {
+    "statusOnline": "Shield Engine Active",
+    "zeroStorage": "Zero-Storage Privacy",
+    "ssrfGuard": "SSRF & Link Defang On",
+    "helpline": "India Cyber Helpline: 1930"
+  },
+  "playbook": {
+    "title": "UPI & Digital Payment Defense Playbook",
+    "subtitle": "Paste a message, link, email, or screenshot on the left to inspect it—or review these critical rules.",
+    "rule1Title": "PIN is ONLY for Sending Money",
+    "rule1Desc": "You never need to enter your UPI PIN or scan a QR code to receive cashback, refunds, or prizes.",
+    "rule2Title": "Verify Urgent KYC Threats Independently",
+    "rule2Desc": "Banks do not threaten 24-hour account blocks via random SMS or WhatsApp links. Open your official bank app directly.",
+    "rule3Title": "Never Install Screen-Sharing Apps",
+    "rule3Desc": "Scammers posing as bank support ask you to install AnyDesk or TeamViewer to steal OTPs and banking credentials.",
+    "emergencyTitle": "Already clicked or lost money?",
+    "emergencyDesc": "Call 1930 immediately (National Cybercrime Helpline) or report at cybercrime.gov.in to freeze fraudulent transfers."
+  }
+}
